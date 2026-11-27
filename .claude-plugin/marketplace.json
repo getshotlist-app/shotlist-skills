@@ -1,0 +1,15 @@
+{
+  "name": "shotlist",
+  "owner": {
+    "name": "Shotlist",
+    "url": "https://shotlist.design"
+  },
+  "description": "Real iOS, macOS and web app screens for coding agents, plus a native SwiftUI design skill.",
+  "plugins": [
+    {
+      "name": "shotlist",
+      "source": "./",
+      "description": "Shotlist MCP connection plus two skills: shotlist-research (study real app screens) and shotlist-native-design (native SwiftUI build bar)."
+    }
+  ]
+}

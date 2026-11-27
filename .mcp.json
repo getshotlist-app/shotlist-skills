@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shotlist": {
+      "type": "http",
+      "url": "https://shotlist.design/mcp"
+    }
+  }
+}

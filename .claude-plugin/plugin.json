@@ -1,0 +1,10 @@
+{
+  "name": "shotlist",
+  "version": "0.1.0",
+  "description": "Shotlist for coding agents: study real iOS, macOS and web app screens through the Shotlist MCP, then build native SwiftUI screens that hold up next to them.",
+  "author": { "name": "Shotlist", "url": "https://shotlist.design" },
+  "homepage": "https://shotlist.design/connect",
+  "repository": "https://github.com/shotlist-design/shotlist-skills",
+  "license": "MIT",
+  "keywords": ["mcp", "design", "ui", "ios", "macos", "swiftui", "paywall", "onboarding", "references"]
+}
