@@ -18,7 +18,7 @@ design** decides how to build it.
 ### Claude Code (plugin: skills + MCP in one step)
 
 ```bash
-claude plugin marketplace add shotlist-design/shotlist-skills
+claude plugin marketplace add getshotlist-app/shotlist-skills
 ```
 
 ```bash
@@ -30,13 +30,13 @@ Then open `/mcp`, select **shotlist** and sign in with your Shotlist account.
 ### Any agent (skills.sh)
 
 ```bash
-npx skills@latest add shotlist-design/shotlist-skills
+npx skills@latest add getshotlist-app/shotlist-skills
 ```
 
 Only the SwiftUI skill:
 
 ```bash
-npx skills@latest add shotlist-design/shotlist-skills --skill shotlist-native-design
+npx skills@latest add getshotlist-app/shotlist-skills --skill shotlist-native-design
 ```
 
 Then connect the MCP as described under [Connect your agent](https://shotlist.design/connect).

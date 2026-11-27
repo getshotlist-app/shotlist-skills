@@ -5,7 +5,7 @@
   "description": "Real iOS, macOS and web app screens for your agent: study how shipping apps build paywalls, onboarding and settings, then build native SwiftUI screens from them.",
   "author": { "name": "Shotlist" },
   "homepage": "https://shotlist.design/connect",
-  "repository": "https://github.com/shotlist-design/shotlist-skills",
+  "repository": "https://github.com/getshotlist-app/shotlist-skills",
   "license": "MIT",
   "keywords": ["cursor", "plugin", "mcp", "shotlist", "design", "ui", "ios", "macos", "swiftui", "skills"],
   "mcpServers": "mcp.json"
